@@ -1,23 +1,31 @@
-<h1 align="center">
-	NetPractice
-</h1>
+<h1 align="center">NetPractice</h1>
 
-<p align="center">
-    <img src="https://github.com/riceset/riceset/blob/main/42_badges/netpracticee.png" />
-</p>
+<p align="center"><b><i>A browser-based networking exercise from the 42 curriculum.</i></b></p>
 
-## Summary
-> <i>This project is a general practical exercise to let you discover networking.</i>
-> <i>You will have to configure small-scale networks. To do so, it will be necessary to understand how TCP/IP addressing works.
-You will have to complete 10 levels.</i>
+<p align="center"><a href="https://riceset.github.io/NetPractice/"><img src="docs/assets/exercise.jpg" width="760" alt="A live NetPractice exercise showing hosts, routers, routes and connectivity goals"></a></p>
 
-## Getting Started
-Access this URL to start practicing!
+<p align="center"><a href="https://riceset.github.io/NetPractice/">Open the practice interface</a></p>
 
-https://riceset.github.io/NetPractice/
+## What you'll practice
 
-> [!IMPORTANT]
-> 
-> In this project, the networks you will work with are not real ones.
-> They will be available via a training interface that you will open in
-> your web browser.
+- IPv4 addresses and subnet masks
+- Routing tables and default gateways
+- Connectivity between hosts across multiple networks
+
+The interface contains ten training levels. Edit the configuration fields and use **Check again** to validate the connectivity goals. The screenshot is from the hosted exercise, not a real network.
+
+## Run locally
+
+The interface is a static website. Clone the repository and open `index.html` in a browser, or serve it locally:
+
+```sh
+git clone https://github.com/riceset/NetPractice.git
+cd NetPractice
+python3 -m http.server 8000
+```
+
+Visit `http://localhost:8000` to get started.
+
+## Credits
+
+The NetPractice exercises and interface are part of the 42 curriculum. This repository hosts a copy for practice; it is not an original network simulator.
